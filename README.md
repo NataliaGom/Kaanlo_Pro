@@ -113,10 +113,4 @@ Pytest aprobó las seis pruebas. Starlette emitió una advertencia de deprecaci�
 
 Las capturas de la verificación local quedaron en `.qa/evidencias/`. La prueba del navegador usó una SQLite de verificación separada de la base predeterminada.
 
-### Recorrido para el reporte académico
 
-1. Abre dos perfiles de navegador o una ventana normal y otra privada. Ingresa como Ana en una y como clínica en la otra.
-2. Registra una mascota como Ana y solicita una cita futura. Captura el estado «Por confirmar». En la clínica, abre **Agenda → Solicitudes pendientes**, selecciona la cita y confírmala. Regresa al portal de Ana y pulsa **Actualizar** para capturar el nuevo estado.
-3. Desde la cita, abre **Ver expediente** y registra una consulta, una vacuna con próxima dosis y un tratamiento con fecha de revisión. Captura su aparición en **Expediente**, **Vacunación** e **Indicaciones** del portal de Ana.
-4. En la clínica, abre **Facturación → Registrar pago** y vincúlalo con esa mascota. En el portal de Ana, captura el importe en **Costos** y abre el comprobante en **Facturación**.
-5. Recarga ambos portales y reinicia el backend manteniendo el mismo archivo SQLite. Comprueba los registros otra vez. Ingresa como Daniela para verificar que su lista de mascotas se limita a Coco.
